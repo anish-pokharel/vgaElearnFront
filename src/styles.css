@@ -1,0 +1,38 @@
+body { background: #f4f6fa; color: #1c2333; }
+h1 { font-size: 1.5rem; margin-bottom: 1rem; } h2 { font-size: 1.05rem; margin-bottom: .75rem; }
+main { padding: 1.25rem; }
+main.with-sidebar { margin-left: 230px; }
+.sidebar { position: fixed; inset: 0 auto 0 0; width: 230px; background: #14213d; color: #fff; display: flex; flex-direction: column; padding: 1rem .75rem; overflow-y: auto; z-index: 20; }
+.brand { font-weight: 700; font-size: 1.3rem; } .who { margin: .5rem 0 1rem; } .who small { display: block; opacity: .65; text-transform: capitalize; }
+.sidebar a, .logout { color: #cfd8ea; text-decoration: none; padding: .5rem .75rem; border-radius: 8px; background: none; border: 0; text-align: left; }
+.sidebar a.active, .sidebar a:hover { background: #2457c5; color: #fff; }
+.logout { margin-top: auto; }
+.menu-btn { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; }
+@media (max-width: 991px) { main.with-sidebar { margin-left: 0; padding-bottom: 4rem; } .sidebar { transform: translateX(-100%); transition: transform .2s; } .sidebar.open { transform: none; } }
+.card { border: 1px solid #e3e7ef; border-radius: 12px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .75rem; margin-bottom: 1rem; }
+.stat { background: #fff; border: 1px solid #e3e7ef; border-radius: 12px; padding: .75rem 1rem; font-size: .85rem; color: #5b657a; }
+.stat b { display: block; font-size: 1.35rem; color: #1c2333; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; } .filters > select, .filters > input { flex: 1 1 140px; width: auto; }
+.line { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .4rem 0; border-bottom: 1px solid #eef0f5; }
+.tree.selected { background: #eaf0fd; }
+.empty { color: #7a8499; text-align: center; padding: 1.25rem; }
+.chip { display: inline-block; border: 1px solid #d5dbe8; background: #fff; border-radius: 20px; padding: .2rem .75rem; margin: 0 .35rem .35rem 0; }
+.chart-box { position: relative; height: 250px; }
+.pre { white-space: pre-wrap; }
+.auth { max-width: 400px; margin: 8vh auto; } .auth.wide { max-width: 760px; margin-top: 2vh; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; display: inline-flex; align-items: center; justify-content: center; background: #e8ecf5; margin-right: .4rem; }
+.picker { max-height: 260px; overflow: auto; border: 1px solid #e3e7ef; border-radius: 8px; padding: .5rem; margin-top: .5rem; }
+.exam-bar { position: sticky; top: 0; z-index: 10; display: flex; gap: 1rem; align-items: center; justify-content: space-between; background: #fff; border: 1px solid #e3e7ef; border-radius: 10px; padding: .6rem 1rem; margin-bottom: 1rem; }
+.timer { font: 600 1.3rem ui-monospace, monospace; margin-left: auto; } .timer.low { color: #c2413b; }
+.option { display: block; border: 1px solid #d5dbe8; border-radius: 10px; padding: .75rem 1rem; margin-bottom: .5rem; cursor: pointer; }
+.option.selected { border-color: #2457c5; background: #eaf0fd; } .option.right { border-color: #1f8a5b; background: #e6f5ee; }
+.palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: .35rem; }
+.palette button { height: 40px; border: 1px solid #d5dbe8; background: #fff; border-radius: 8px; }
+.palette .done { background: #2457c5; color: #fff; } .palette .review { background: #ffc94d; color: #1c2333; } .palette .now { outline: 3px solid #14213d; }
+.review-card { border-left: 4px solid #a8b0bd; } .review-card.correct { border-left-color: #1f8a5b; } .review-card.incorrect { border-left-color: #c2413b; }
+.status-approved { background: #1f8a5b; } .status-pending { background: #b7791f; } .status-rejected { background: #c2413b; } .status-draft { background: #6b7489; }
+.loading-bar { position: fixed; top: 0; left: 0; height: 3px; width: 40%; background: #2457c5; z-index: 100; animation: slide 1s infinite ease-in-out; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(350%); } }
+.toasts { position: fixed; top: 1rem; right: 1rem; z-index: 90; max-width: 340px; }
+.overlay { position: fixed; inset: 0; background: #0007; display: grid; place-items: center; z-index: 80; padding: 1rem; } .dialog { max-width: 420px; width: 100%; }
